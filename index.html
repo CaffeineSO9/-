@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="iOS 风格个人网站：洛阳三日旅游攻略、景点路线、美食与行前清单。"
+    />
+    <title>洛阳旅行手记 | iOS Style Guide</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-mark">洛</span>
+        <span>Luoyang Notes</span>
+      </a>
+      <nav class="desktop-nav" aria-label="页面导航">
+        <a href="#route">路线</a>
+        <a href="#places">景点</a>
+        <a href="#food">美食</a>
+        <a href="#checklist">清单</a>
+      </nav>
+      <a class="header-action" href="#route">开始规划</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          class="hero-media"
+          src="assets/luoyang-hero.png"
+          alt="夕阳下的洛阳山水、石窟与牡丹旅行主视觉"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">私人收藏 · 2026 版</p>
+            <h1 id="hero-title">洛阳 72 小时古都旅行攻略</h1>
+            <p class="hero-lead">
+              按“龙门石窟、博物馆、老城夜游、汤馆早餐”的节奏走，保留足够慢下来的时间。
+            </p>
+            <div class="hero-actions" aria-label="快捷操作">
+              <a class="primary-button" href="#route">查看三日路线</a>
+              <a class="secondary-button" href="#checklist">行前清单</a>
+            </div>
+          </div>
+
+          <aside class="phone-card" aria-label="旅行摘要">
+            <div class="phone-status">
+              <span>09:41</span>
+              <span class="signal" aria-hidden="true"></span>
+            </div>
+            <div class="weather-widget">
+              <span>LY</span>
+              <strong>春秋最舒服</strong>
+              <small>牡丹季人多，提前订房</small>
+            </div>
+            <div class="quick-grid">
+              <div>
+                <span>建议天数</span>
+                <strong>3 天 2 晚</strong>
+              </div>
+              <div>
+                <span>抵达站</span>
+                <strong>洛阳龙门</strong>
+              </div>
+              <div>
+                <span>主线</span>
+                <strong>石窟 + 老城</strong>
+              </div>
+              <div>
+                <span>预算</span>
+                <strong>丰俭可控</strong>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="overview section" aria-label="旅行概览">
+        <div class="overview-item">
+          <span class="soft-icon">1</span>
+          <div>
+            <h2>节奏</h2>
+            <p>上午看重磅景点，下午留给博物馆和街区，晚上安排夜景与小吃。</p>
+          </div>
+        </div>
+        <div class="overview-item">
+          <span class="soft-icon">2</span>
+          <div>
+            <h2>住宿</h2>
+            <p>首次来洛阳优先住洛邑古城、应天门、丽景门一带，夜游和觅食更方便。</p>
+          </div>
+        </div>
+        <div class="overview-item">
+          <span class="soft-icon">3</span>
+          <div>
+            <h2>提醒</h2>
+            <p>热门景区和博物馆以官方预约、开放时间、限流信息为准，节假日提前确认。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section route-section" id="route" aria-labelledby="route-title">
+        <div class="section-heading">
+          <p class="eyebrow">Trip Plan</p>
+          <h2 id="route-title">三日路线</h2>
+          <p>每天一个主题，减少跨城折返。下面的 iOS 分段控件可以切换行程。</p>
+        </div>
+
+        <div class="segmented-control" role="tablist" aria-label="选择旅行天数">
+          <button class="segment active" type="button" role="tab" aria-selected="true" data-day="day1">
+            Day 1
+          </button>
+          <button class="segment" type="button" role="tab" aria-selected="false" data-day="day2">
+            Day 2
+          </button>
+          <button class="segment" type="button" role="tab" aria-selected="false" data-day="day3">
+            Day 3
+          </button>
+        </div>
+
+        <div class="day-panels">
+          <article class="day-panel active" id="day1" role="tabpanel">
+            <div class="day-header">
+              <span>Day 1</span>
+              <h3>抵达洛阳 · 老城夜游</h3>
+            </div>
+            <ol class="timeline">
+              <li>
+                <strong>下午：抵达洛阳龙门站</strong>
+                <p>先去酒店放行李。住老城附近可直接串起丽景门、十字街、洛邑古城。</p>
+              </li>
+              <li>
+                <strong>傍晚：丽景门到十字街</strong>
+                <p>用步行打开洛阳老城，先吃一碗汤，再慢慢逛夜市。</p>
+              </li>
+              <li>
+                <strong>夜晚：洛邑古城拍夜景</strong>
+                <p>适合汉服妆造和夜景照片，人多时把拍照点放到巷子深处更从容。</p>
+              </li>
+            </ol>
+          </article>
+
+          <article class="day-panel" id="day2" role="tabpanel" hidden>
+            <div class="day-header">
+              <span>Day 2</span>
+              <h3>龙门石窟 · 博物馆主线</h3>
+            </div>
+            <ol class="timeline">
+              <li>
+                <strong>上午：龙门石窟</strong>
+                <p>尽量早到，先走西山核心区，再看东山与香山寺，避开正午暴晒。</p>
+              </li>
+              <li>
+                <strong>下午：洛阳博物馆</strong>
+                <p>适合把城市历史补齐。节假日热门时段建议提前预约。</p>
+              </li>
+              <li>
+                <strong>晚上：应天门或明堂天堂</strong>
+                <p>夜景更出片，若当天体力不足，就只保留应天门外广场散步。</p>
+              </li>
+            </ol>
+          </article>
+
+          <article class="day-panel" id="day3" role="tabpanel" hidden>
+            <div class="day-header">
+              <span>Day 3</span>
+              <h3>白马寺 · 返程前慢逛</h3>
+            </div>
+            <ol class="timeline">
+              <li>
+                <strong>清晨：牛肉汤早餐</strong>
+                <p>本地汤馆适合早去，点饼丝、丸子或油旋，别把早餐拖到太晚。</p>
+              </li>
+              <li>
+                <strong>上午：白马寺</strong>
+                <p>中国第一古刹的历史感强，国际佛殿区也适合慢慢看建筑细节。</p>
+              </li>
+              <li>
+                <strong>下午：隋唐洛阳城或咖啡小憩</strong>
+                <p>按返程时间选择轻量行程，避免最后一天塞太满。</p>
+              </li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <section class="section places-section" id="places" aria-labelledby="places-title">
+        <div class="section-heading">
+          <p class="eyebrow">Must See</p>
+          <h2 id="places-title">景点速览</h2>
+          <p>把重磅景点和轻量街区分开安排，行程更稳。</p>
+        </div>
+
+        <div class="place-grid">
+          <article class="place-card">
+            <span class="tag">世界遗产</span>
+            <h3>龙门石窟</h3>
+            <p>洛阳旅行的核心。建议安排半天，拍照和讲解都值得留时间。</p>
+            <a href="https://www.lmsk.cn/" target="_blank" rel="noreferrer">官方信息</a>
+          </article>
+          <article class="place-card">
+            <span class="tag">历史</span>
+            <h3>白马寺</h3>
+            <p>适合放在返程日上午，节奏不赶，建筑层次和院落氛围都耐看。</p>
+            <a href="https://www.ly.gov.cn/" target="_blank" rel="noreferrer">洛阳政务入口</a>
+          </article>
+          <article class="place-card">
+            <span class="tag">室内</span>
+            <h3>洛阳博物馆</h3>
+            <p>下雨、炎热或旅行中段都适合。提前查看预约和临展安排。</p>
+            <a href="https://www.lymuseum.com/" target="_blank" rel="noreferrer">官方信息</a>
+          </article>
+          <article class="place-card">
+            <span class="tag">夜游</span>
+            <h3>洛邑古城</h3>
+            <p>夜景、妆造、街巷小吃集中，但周末人流明显，适合错峰进入。</p>
+            <a href="#food">顺路觅食</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="food" aria-labelledby="food-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Food & Stay</p>
+          <h2 id="food-title">吃住建议</h2>
+          <p>洛阳的打开方式，通常从一碗热汤开始。</p>
+        </div>
+
+        <div class="split-grid">
+          <div class="list-card">
+            <h3>必吃清单</h3>
+            <ul class="pill-list">
+              <li>牛肉汤 / 羊肉汤</li>
+              <li>洛阳水席</li>
+              <li>不翻汤</li>
+              <li>浆面条</li>
+              <li>牡丹饼</li>
+            </ul>
+          </div>
+          <div class="list-card accent">
+            <h3>住宿区域</h3>
+            <p>
+              老城、应天门、丽景门附近适合第一次来；洛阳龙门站附近适合晚到早走；想安静可选新区。
+            </p>
+          </div>
+          <div class="list-card">
+            <h3>交通逻辑</h3>
+            <p>
+              城区以打车和地铁组合最省心。龙门石窟、白马寺建议预留单独半天，别和太多室内点硬凑。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section checklist-section" id="checklist" aria-labelledby="checklist-title">
+        <div class="section-heading">
+          <p class="eyebrow">Before Go</p>
+          <h2 id="checklist-title">行前清单</h2>
+          <p>勾选状态会保存在当前浏览器里，适合出发前逐项核对。</p>
+        </div>
+
+        <div class="checklist" aria-label="行前待办">
+          <label><input type="checkbox" /> 确认龙门石窟开放时间和预约要求</label>
+          <label><input type="checkbox" /> 查询洛阳博物馆预约名额</label>
+          <label><input type="checkbox" /> 预订老城或应天门附近住宿</label>
+          <label><input type="checkbox" /> 准备舒适鞋、防晒、充电宝</label>
+          <label><input type="checkbox" /> 牡丹季或节假日提前订返程票</label>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="移动端快捷导航">
+      <a href="#route">路线</a>
+      <a href="#places">景点</a>
+      <a href="#food">美食</a>
+      <a href="#checklist">清单</a>
+    </nav>
+
+    <footer class="site-footer">
+      <p>内容为个人旅行规划页。景区开放、预约、票务以官方平台实时信息为准。</p>
+      <p>主视觉由 AI 生成并已保存为本地项目资产。</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
